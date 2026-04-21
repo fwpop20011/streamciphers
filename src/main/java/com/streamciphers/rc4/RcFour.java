@@ -14,10 +14,8 @@ public class RcFour implements Coder {
         k = new byte[256];
         s = new byte[256];
 
-        final byte[] k_seq = key;
-
         for(int i = 0; i < 256; i++) {
-            k[i] = k_seq[i % key.length];
+            k[i] = key[i % key.length];
         }
 
         for(int i = 0; i < s.length; i++) s[i] = (byte)i;

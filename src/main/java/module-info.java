@@ -3,6 +3,6 @@ module com.streamciphers.streamciphers {
     requires javafx.fxml;
 
 
-    opens com.streamciphers.streamciphers to javafx.fxml;
-    exports com.streamciphers.streamciphers;
+    opens com.streamciphers to javafx.fxml;
+    exports com.streamciphers;
 }

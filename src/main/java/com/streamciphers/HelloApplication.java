@@ -1,4 +1,4 @@
-package com.streamciphers.streamciphers;
+package com.streamciphers;
 
 import javafx.application.Application;
 import javafx.fxml.FXMLLoader;

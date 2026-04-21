@@ -1,4 +1,4 @@
-package com.streamciphers.streamciphers;
+package com.streamciphers;
 
 import javafx.fxml.FXML;
 import javafx.scene.control.Label;

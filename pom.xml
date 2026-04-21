@@ -61,7 +61,7 @@
                         <id>default-cli</id>
                         <configuration>
                             <mainClass>
-                                com.streamciphers.streamciphers/com.streamciphers.streamciphers.HelloApplication
+                                com.streamciphers.streamciphers/com.streamciphers.HelloApplication
                             </mainClass>
                             <launcher>app</launcher>
                             <jlinkZipName>app</jlinkZipName>

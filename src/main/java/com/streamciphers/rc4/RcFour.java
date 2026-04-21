@@ -4,7 +4,7 @@ import com.streamciphers.Coder;
 
 public class RcFour implements Coder {
     private final byte[] k;
-    private byte[] s;
+    private final byte[] s;
 
     public RcFour(byte[] key) throws IllegalArgumentException {
         if(key == null) throw new IllegalArgumentException("Key must not be null");

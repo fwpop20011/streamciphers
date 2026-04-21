@@ -5,4 +5,7 @@ module com.streamciphers.streamciphers {
 
     opens com.streamciphers to javafx.fxml;
     exports com.streamciphers;
+    exports com.streamciphers.rc4;
+    exports com.streamciphers.a5;
+    exports com.streamciphers.chacha20;
 }

@@ -42,6 +42,22 @@ public class RcFourTest {
         assertEquals(inputEncoded, byteToHex(encoded));
     }
 
+    @Test void decodeTest(){
+        RcFour rcFour = new RcFour(key.getBytes());
+        byte[] encoded = rcFour.encode(input.getBytes());
+        System.out.println("----- Key -----");
+        System.out.println(byteToHex(key.getBytes()));
+        System.out.println("----- Input -----");
+        System.out.println(input);
+        System.out.println("----- Encoded -----");
+        System.out.println(byteToHex(encoded));
+        assertEquals(inputEncoded, byteToHex(encoded));
+        byte[] decoded = rcFour.decode(encoded);
+        System.out.println("----- Decoded -----");
+        System.out.println(new String(decoded));
+        assertEquals(input, new String(decoded));
+    }
+
 
     // ---------------- Helper methods ---------------- //
 

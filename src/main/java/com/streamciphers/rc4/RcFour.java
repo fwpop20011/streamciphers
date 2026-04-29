@@ -53,7 +53,6 @@ public class RcFour implements Coder {
 
     @Override
     public byte[] decode(byte[] input) {
-        throw new UnsupportedOperationException();
+       return encode(input);
     }
-
 }
